@@ -33,7 +33,7 @@ Product category
 
 Product size
 
-Fulfillment method (Amazon, Merchant)
+Fulfillment method (filpkart, Merchant)
 
 Delivery partner (Easy Ship, Ekart, etc.)
 
@@ -76,7 +76,7 @@ Slicers – Date filtering
 
 Business Impact & Insights
 
-Amazon fulfillment shows higher order processing
+filpkart fulfillment shows higher order processing
 
 Easy Ship and Ekart dominate deliveries
 
@@ -92,7 +92,4 @@ These insights help understand customer demand, optimize delivery partners, and 
 
  dashboard screenshot below:
 
-![Flipkart Dashboard](https://github.com/sumisthabanerjee096-del/Powerbi_dashboard/blob/main/sales%20dashboard%20%20.jpeg)
-
-
-Sumistha Banerjee
+![Flipkart Dashboard](https://github.com/sumisthabanerjee096-del/Powerbi_dashboard/blob/main/sales%20dashboard%20%20.jpeg
