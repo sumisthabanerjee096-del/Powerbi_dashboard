@@ -9,7 +9,7 @@ An interactive and analytical dashboard created to explore Flipkart’s sales pe
 This dashboard was built to analyze Flipkart’s sales dataset and highlight the key business insights that support decision-making.
 It helps understand sales trends, shipment behavior, courier performance, and customer preferences.
 
-3.Tech Stack
+3. Tech Stack
 
 The dashboard was built using the following tools:
 
